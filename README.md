@@ -1,4 +1,3 @@
-# Latino-Dashboard
 # Where U.S. Latino Adults Live: Weighted Estimates by Census Division
 
 **Interactive dashboard:** [LatinoDash on Tableau Public](https://public.tableau.com/app/profile/juan.lopez.valderrama/viz/LatinoDash/Dashboard1)
