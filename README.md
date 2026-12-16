@@ -13,7 +13,7 @@ About half of U.S. Latino adults live in two divisions: the **Pacific (30.1%)** 
 
 ## Data
 Pew Research Center, **2021 National Survey of Latinos** (American Trends Panel Wave 86), n = 3,375 Latino adults.
-The raw data are **not included** in this repository. They are available from Pew Research Center: [link to the ATP Wave 86 dataset page].
+The raw data are **not included** in this repository. They are available from Pew Research Center: American Trends Panel Wave 86..
 
 ## Methods
 - Weighted percentages and 95% confidence intervals estimated with `PROC SURVEYFREQ` using the survey weight `WEIGHT_W86`.
